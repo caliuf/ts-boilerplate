@@ -16,7 +16,7 @@
     "@project/adapter-pino": "workspace:*",
     "@project/contracts": "workspace:*",
     "@project/greetings": "workspace:*",
-    "hono": "4.13.19",
+    "hono": "4.13.26",
     "zod": "4.6.7"
   }
 }
